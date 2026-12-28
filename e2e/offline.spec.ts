@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test.use({ baseURL: "http://localhost:3171" });
+test.use({ baseURL: "http://localhost:3241" });
 
 test("works offline after the service worker has cached the app shell", async ({
   page,

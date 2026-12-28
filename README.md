@@ -38,14 +38,14 @@ offline-capable PWA (add to home screen / install from the browser menu).
 
 ```bash
 yarn install
-yarn dev              # dev server (http://localhost:3170)
+yarn dev              # dev server (http://localhost:3240)
 ```
 
 Other commands:
 
 ```bash
 yarn build             # tsc -b + production build → dist/
-yarn build:netlify     # dual build: netlify/ (root) + netlify/wordwright/ (GH Pages)
+yarn build:netlify     # dual build: netlify/ (root) + netlify/wordwright/ (craigmcn.com/wordwright)
 yarn test              # vitest watch mode
 yarn test:coverage     # vitest run --coverage
 yarn test:e2e          # Playwright headless E2E (run `yarn playwright install` once first)
