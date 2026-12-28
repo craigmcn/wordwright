@@ -105,7 +105,7 @@ need to touch `clockPartStage` or the difficulty configs.
 
 ```bash
 yarn install
-yarn dev        # http://localhost:3170
+yarn dev        # http://localhost:3240
 ```
 
 `yarn test` runs the unit/component tests (Vitest + Testing Library);

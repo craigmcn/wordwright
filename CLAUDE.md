@@ -8,9 +8,9 @@ as an offline-capable PWA via `vite-plugin-pwa`.
 ## Commands
 
 ```bash
-yarn dev             # dev server (http://localhost:3170)
+yarn dev             # dev server (http://localhost:3240)
 yarn build           # tsc -b + production build → dist/
-yarn build:netlify   # dual build: netlify/ (root) + netlify/wordwright/ (GH Pages)
+yarn build:netlify   # dual build: netlify/ (root) + netlify/wordwright/ (craigmcn.com/wordwright)
 yarn test            # vitest watch mode
 yarn test:coverage   # vitest run --coverage
 yarn test:e2e        # Playwright headless E2E (run `yarn playwright install` once first)
